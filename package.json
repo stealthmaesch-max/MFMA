@@ -6,8 +6,8 @@
     "test:ui": "node --test tests/mobile-driver-ui.test.js"
   },
   "devDependencies": {
-    "@firebase/rules-unit-testing": "^5.0.0",
-    "firebase": "^12.1.0",
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "firebase": "^13.5.1",
     "firebase-tools": "^15.29.0",
     "playwright": "^1.63.0"
   }
